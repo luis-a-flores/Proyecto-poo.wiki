@@ -1,1 +1,1 @@
-Welcome to the Proyecto-poo wiki!
+Welcome to the Proyecto-poo [wiki](prueba)!
